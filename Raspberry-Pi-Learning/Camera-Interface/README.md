@@ -1,6 +1,7 @@
 # Camera Interface – Day 12
 
 This project covers USB cameras, mobile IP cameras, Raspberry Pi camera modules, and introductory OpenCV image/video operations.
+I have personally done the project with mobile IP cammera and left the other methods for future reference.
 
 ## Practical completed
 The IP camera display program was run on a laptop using an Android phone with the IP Webcam application. The phone and laptop should be reachable on the same local network.
