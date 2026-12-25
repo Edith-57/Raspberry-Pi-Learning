@@ -1,0 +1,5 @@
+# Recommended: 64-bit Python 3.10 on Windows
+tensorflow==2.10.1
+numpy==1.23.5
+opencv-python==4.8.1.78
+pygame==2.5.2
